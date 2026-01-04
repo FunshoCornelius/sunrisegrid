@@ -22,6 +22,7 @@ interface ContactInfo {
 const year = new Date().getFullYear();
 
 const informationLinks: FooterLink[] = [
+  { label: "Home", href: "#" },
   { label: "About", href: "#about" },
   { label: "Features", href: "#features" },
   { label: "Products", href: "#products" },

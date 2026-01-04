@@ -62,10 +62,10 @@ const AboutSection: React.FC = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Your Smarter Alternative
+            Your <span className="text-primary">Smarter</span> Alternative
           </h2>
           <div className="w-20 h-1 bg-primary mx-auto mb-8"></div>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base text-muted-foreground max-w-3xl mx-auto">
             Affordable solar. Trusted service. Powering homes & businesses
             across Nigeria.
           </p>
@@ -84,18 +84,18 @@ const AboutSection: React.FC = () => {
             <h3 className="text-3xl font-bold text-foreground">
               Power Beyond Limits
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed">
+            <p className="text-muted-foreground text-sm leading-relaxed">
               At SunriseGrid, we don't just provide solar panels and inverters.
               We deliver intelligent energy independence — seamlessly designed,
               technologically advanced, and built for Africa's most discerning
               homes and businesses.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed">
+            <p className="text-muted-foreground text-sm leading-relaxed">
               Nigeria has one of the world's best solar resources, yet our
               per-capita solar power capacity is less than 1% of leaders like
               Australia and Chile. The gap is huge — but so is the opportunity.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed">
+            <p className="text-muted-foreground text-sm leading-relaxed">
               We believe Nigeria can rise to meet this challenge, building
               homes, businesses, and cities powered by clean energy. The sun is
               free. Let's use it.
@@ -124,18 +124,18 @@ const AboutSection: React.FC = () => {
               This is Smart Energy. This is SunriseGrid.
             </h3>
             <div className="space-y-4 text-muted-foreground">
-              <p className="text-lg">
+              <p className="text-base">
                 <span className="text-foreground font-semibold">
                   Solar isn't complicated.
                 </span>
               </p>
-              <ul className="space-y-3 text-lg">
+              <ul className="space-y-3 text-sm">
                 <li>☀️ Sunlight powers your panels.</li>
                 <li>⚡ Your inverter converts it.</li>
                 <li>🔋 Your batteries store it.</li>
                 <li>🏠 Your home stays bright, grid or no grid.</li>
               </ul>
-              <p className="text-xl font-semibold text-primary pt-4">
+              <p className="text-base font-semibold text-primary pt-4">
                 Energy that's reliable.
                 <br />
                 Energy that's smart.
@@ -166,7 +166,7 @@ const AboutSection: React.FC = () => {
               <h4 className="text-xl font-bold text-foreground mb-3">
                 {value.title}
               </h4>
-              <p className="text-muted-foreground leading-relaxed">
+              <p className="text-muted-foreground leading-relaxed text-sm">
                 {value.description}
               </p>
             </MotionDiv>

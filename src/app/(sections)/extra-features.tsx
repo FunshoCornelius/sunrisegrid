@@ -46,8 +46,17 @@ export default function SolarFeatures() {
       whileInView="visible"
       viewport={{ once: false, amount: 0.1 }}
     >
+      <h2 className="text-4xl text-center md:text-5xl font-bold text-foreground mb-6">
+        <span className="text-primary">Smart Energy</span>, Simplified
+      </h2>
+      <div className="w-20 h-1 bg-primary mx-auto mb-8"></div>
+      <p className="text-lg text-center text-muted-foreground max-w-3xl mx-auto">
+        Everything you need for reliable, clean power—from solar panels to
+        batteries, inverters to installation. Grid or no grid, your home stays
+        bright.
+      </p>
       {/* Features Row */}
-      <div className="grid grid-cols-1 lg:place-items-center md:grid-cols-3 gap-8 mb-16">
+      <div className="grid grid-cols-1 lg:place-items-center md:grid-cols-3 mt-20 gap-8 mb-16">
         {features.map((feature, index) => (
           <MotionDiv
             key={index}
@@ -69,7 +78,6 @@ export default function SolarFeatures() {
           </MotionDiv>
         ))}
       </div>
-
       {/* Headings Row */}
       <MotionDiv
         className="grid grid-cols-1 md:grid-cols-2 gap-12 text-lg md:text-3xl font-semibold leading-tight"

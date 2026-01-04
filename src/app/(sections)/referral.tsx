@@ -15,7 +15,6 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { MotionDiv } from "@/components/motion/motion";
-import { div } from "motion/react-client";
 
 const steps = [
   {
@@ -84,8 +83,8 @@ export default function Referral() {
             <p className="text-foreground/60 text-base leading-relaxed">
               As soon as your referral successfully places an order, you&apos;ll
               receive a thank-you bonus of 10% discount. And the best part: For
-              every further successful referral, you&aapos;ll receive another
-              10% discount! Join now and benefit together from sustainable solar
+              every further successful referral, you&apos;ll receive another 10%
+              discount! Join now and benefit together from sustainable solar
               energy.
             </p>
           </MotionDiv>
@@ -105,7 +104,7 @@ export default function Referral() {
               transition={{ duration: 0.3 }}
             >
               {/* Glassmorphism Card */}
-              <div className="relative backdrop-blur-xl bg-background/40 border border-foreground/10 rounded-2xl p-8 h-full shadow-lg hover:shadow-xl transition-shadow">
+              <div className="relative backdrop-blur-xl bg-background/40 border border-border rounded-2xl p-8 h-full shadow-lg hover:shadow-xl transition-shadow">
                 {/* Icon */}
                 <div className="w-16 h-16 rounded-full bg-primary flex items-center justify-center mb-6 text-primary-foreground">
                   {step.icon}
@@ -129,49 +128,62 @@ export default function Referral() {
         {/* CTA Button */}
         <MotionDiv className="flex justify-center pt-8" variants={itemVariants}>
           <Dialog>
-            <form>
-              <DialogTrigger asChild>
-                <Button
-                  variant="default"
-                  className="rounded-full cursor-pointer"
-                >
-                  Refer a friend
-                </Button>
-              </DialogTrigger>
-              <DialogContent className="sm:max-w-[425px]">
-                <DialogHeader>
-                  <DialogTitle>Edit profile</DialogTitle>
-                  <DialogDescription>
-                    Make changes to your profile here. Click save when
-                    you&apos;re done.
-                  </DialogDescription>
-                </DialogHeader>
-                <div className="grid gap-4">
-                  <div className="grid gap-3">
-                    <Label htmlFor="name-1">Name</Label>
-                    <Input
-                      id="name-1"
-                      name="name"
-                      defaultValue="Pedro Duarte"
-                    />
-                  </div>
-                  <div className="grid gap-3">
-                    <Label htmlFor="username-1">Username</Label>
-                    <Input
-                      id="username-1"
-                      name="username"
-                      defaultValue="@peduarte"
-                    />
-                  </div>
+            <DialogTrigger asChild>
+              <Button variant="default" className="rounded-full cursor-pointer">
+                Refer a friend
+              </Button>
+            </DialogTrigger>
+            <DialogContent className="sm:max-w-[425px]">
+              <DialogHeader>
+                <DialogTitle>Refer a Friend</DialogTitle>
+                <DialogDescription>
+                  Enter your details and your friend's contact information.
+                  We&apos;ll reach out to them and you&apos;ll get your reward!
+                </DialogDescription>
+              </DialogHeader>
+              <div className="grid gap-4 py-4">
+                <div className="grid gap-3">
+                  <Label htmlFor="your-name">Your Name</Label>
+                  <Input
+                    id="your-name"
+                    name="yourName"
+                    placeholder="John Doe"
+                  />
                 </div>
-                <DialogFooter>
-                  <DialogClose asChild>
-                    <Button variant="outline">Cancel</Button>
-                  </DialogClose>
-                  <Button type="submit">Save changes</Button>
-                </DialogFooter>
-              </DialogContent>
-            </form>
+                <div className="grid gap-3">
+                  <Label htmlFor="your-email">Your Email</Label>
+                  <Input
+                    id="your-email"
+                    name="yourEmail"
+                    type="email"
+                    placeholder="john@example.com"
+                  />
+                </div>
+                <div className="grid gap-3">
+                  <Label htmlFor="friend-name">Friend&apos;s Name</Label>
+                  <Input
+                    id="friend-name"
+                    name="friendName"
+                    placeholder="Jane Smith"
+                  />
+                </div>
+                <div className="grid gap-3">
+                  <Label htmlFor="friend-email">Friend&apos;s Email</Label>
+                  <Input
+                    id="friend-email"
+                    name="friendEmail"
+                    type="email"
+                    placeholder="jane@example.com"
+                  />
+                </div>
+              </div>
+              <DialogFooter>
+                <DialogClose asChild>
+                  <Button variant="outline">Cancel</Button>
+                </DialogClose>
+                <Button type="submit">Send Referral</Button>
+              </DialogFooter>
+            </DialogContent>
           </Dialog>
         </MotionDiv>
       </MotionDiv>

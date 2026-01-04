@@ -30,6 +30,10 @@
   --secondaryDarker: oklch(0.48 0.09 85);
   --secondary-foreground: oklch(0.26 0.07 145);
 
+  /* Dialog */
+  --dialogBackground: oklch(0.145 0 0);
+  --dialogForeground: oklch(0.985 0 0);
+
   --muted: oklch(0.97 0 0);
   --muted-foreground: oklch(0.556 0 0);
   --accent: oklch(0.97 0 0);
@@ -107,8 +111,8 @@
 
 @media (prefers-color-scheme: light) {
   :root {
-    --background: #eacacf;
-    --foreground: #171717;
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
   }
 }
 
