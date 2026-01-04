@@ -1,7 +1,5 @@
-"use client";
-
 import { Edit3, Mail, Gift } from "lucide-react";
-import { motion, Variants } from "framer-motion";
+import { Variants } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
 import {

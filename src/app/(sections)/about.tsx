@@ -1,7 +1,6 @@
-import React from "react";
 import { Variants } from "framer-motion";
 import { Sun, Zap, Shield, Lightbulb } from "lucide-react";
-import { MotionA, MotionButton, MotionDiv } from "@/components/motion/motion";
+import { MotionA, MotionDiv } from "@/components/motion/motion";
 
 const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 30 },
