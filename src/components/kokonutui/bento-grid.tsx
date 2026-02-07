@@ -384,13 +384,7 @@ function Services({ products }: { products: BentoItem["products"] }) {
             <h3 className="text-base font-semibold text-white">
               {product.title}
             </h3>
-            <div
-              className="
-              w-5 h-5 rounded-full bg-white/20 backdrop-blur-sm
-              flex items-center justify-center group-hover:bg-white/30
-              transition-colors
-            "
-            >
+            <div className="w-5 h-5 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center group-hover:bg-white/30 transition-colors">
               <ArrowUpRight className="w-2 h-2 text-white" />
             </div>
           </div>
@@ -402,12 +396,7 @@ function Services({ products }: { products: BentoItem["products"] }) {
           </p>
 
           {/* Hover depth overlay */}
-          <div
-            className="
-            absolute inset-0 bg-linear-to-t from-black/20 to-transparent
-            opacity-0 group-hover:opacity-100 transition-opacity
-          "
-          />
+          <div className="absolute inset-0 bg-linear-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
         </motion.div>
       ))}
     </div>
@@ -482,7 +471,7 @@ const MetricsFeature = ({
 };
 
 const BentoCard = ({ item }: { item: BentoItem }) => {
-  const [isHovered, setIsHovered] = useState(false);
+  const [_, setIsHovered] = useState(false);
   const x = useMotionValue(0);
   const y = useMotionValue(0);
   const rotateX = useTransform(y, [-100, 100], [2, -2]);
@@ -523,25 +512,7 @@ const BentoCard = ({ item }: { item: BentoItem }) => {
     >
       <Link
         href={item.href || "#"}
-        className={`
-                    group relative flex flex-col gap-4 h-full rounded-xl p-5
-                    bg-linear-to-b from-neutral-50/60 via-neutral-50/40 to-neutral-50/30 
-                    dark:from-neutral-900/60 dark:via-neutral-900/40 dark:to-neutral-900/30
-                    border border-neutral-200/60 dark:border-neutral-800/60
-                    before:absolute before:inset-0 before:rounded-xl
-                    before:bg-linear-to-b before:from-white/10 before:via-white/20 before:to-transparent 
-                    dark:before:from-black/10 dark:before:via-black/20 dark:before:to-transparent
-                    before:opacity-100 before:transition-opacity before:duration-500
-                    after:absolute after:inset-0 after:rounded-xl after:bg-neutral-50/70 dark:after:bg-neutral-900/70 after:z-[-1]
-                    backdrop-blur-xs
-                    shadow-[0_4px_20px_rgb(0,0,0,0.04)] dark:shadow-[0_4px_20px_rgb(0,0,0,0.2)]
-                    hover:border-neutral-300/50 dark:hover:border-neutral-700/50
-                    hover:shadow-[0_8px_30px_rgb(0,0,0,0.06)] dark:hover:shadow-[0_8px_30px_rgb(0,0,0,0.3)]
-                    hover:backdrop-blur-[6px]
-                    hover:bg-linear-to-b hover:from-neutral-50/60 hover:via-neutral-50/30 hover:to-neutral-50/20
-                    dark:hover:from-neutral-800/60 dark:hover:via-neutral-800/30 dark:hover:to-neutral-800/20
-                    transition-all duration-500 ease-out ${item.className}
-                `}
+        className={`group relative flex flex-col gap-4 h-full rounded-xl p-5 bg-linear-to-b from-neutral-50/60 via-neutral-50/40 to-neutral-50/30 dark:from-neutral-900/60 dark:via-neutral-900/40 dark:to-neutral-900/30 border border-neutral-200/60 dark:border-neutral-800/60 before:absolute before:inset-0 before:rounded-xl before:bg-linear-to-b before:from-white/10 before:via-white/20 before:to-transparent dark:before:from-black/10 dark:before:via-black/20 dark:before:to-transparent before:opacity-100 before:transition-opacity before:duration-500 after:absolute after:inset-0 after:rounded-xl after:bg-neutral-50/70 dark:after:bg-neutral-900/70 after:z-[-1] backdrop-blur-xs shadow-[0_4px_20px_rgb(0,0,0,0.04)] dark:shadow-[0_4px_20px_rgb(0,0,0,0.2)] hover:border-neutral-300/50 dark:hover:border-neutral-700/50 hover:shadow-[0_8px_30px_rgb(0,0,0,0.06)] dark:hover:shadow-[0_8px_30px_rgb(0,0,0,0.3)] hover:backdrop-blur-[6px] hover:bg-linear-to-b hover:from-neutral-50/60 hover:via-neutral-50/30 hover:to-neutral-50/20 dark:hover:from-neutral-800/60 dark:hover:via-neutral-800/30 dark:hover:to-neutral-800/20 transition-all duration-500 ease-out ${item.className}`}
         tabIndex={0}
         aria-label={`${item.title} - ${item.description}`}
       >
